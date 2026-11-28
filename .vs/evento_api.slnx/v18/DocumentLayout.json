@@ -3,6 +3,70 @@
   "WorkspaceRootPath": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\profiles\\appprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:profiles\\appprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\dtos\\responses\\ingressoresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:dtos\\responses\\ingressoresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\dtos\\responses\\eventoresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:dtos\\responses\\eventoresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\dtos\\responses\\localresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:dtos\\responses\\localresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\dtos\\responses\\clienteresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:dtos\\responses\\clienteresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\dtos\\responses\\artistaresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:dtos\\responses\\artistaresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\dtos\\ingressodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:dtos\\ingressodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\dtos\\eventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:dtos\\eventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\dtos\\localdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:dtos\\localdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\dtos\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:dtos\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\dtos\\artistadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:dtos\\artistadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\entities\\local.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:entities\\local.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\entities\\ingresso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:entities\\ingresso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\entities\\evento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:entities\\evento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\entities\\artista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:entities\\artista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -15,28 +79,8 @@
       "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\entities\\artista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:entities\\artista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\evento_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
       "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:evento_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\entities\\ingresso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:entities\\ingresso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\entities\\local.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:entities\\local.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\entities\\evento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|solutionrelative:entities\\evento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A23398AD-5953-6428-20E0-1CD5F446094C}|evento_api.csproj|c:\\users\\hyago\\onedrive\\documentos\\ifro - ads\\pabd - 5\u00BAp\\evento_api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -50,36 +94,154 @@
       "DocumentGroups": [
         {
           "DockedWidth": 203,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Cliente.cs",
-              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Entities\\Cliente.cs",
-              "RelativeDocumentMoniker": "Entities\\Cliente.cs",
-              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Entities\\Cliente.cs",
-              "RelativeToolTip": "Entities\\Cliente.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAkwBgAAAABAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "AppProfile.cs",
+              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Profiles\\AppProfile.cs",
+              "RelativeDocumentMoniker": "Profiles\\AppProfile.cs",
+              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Profiles\\AppProfile.cs",
+              "RelativeToolTip": "Profiles\\AppProfile.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-06T23:34:54.194Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-19T00:08:42.5Z",
+              "WhenOpened": "2026-11-28T15:25:45.529Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "IngressoResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\Responses\\IngressoResponseDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\Responses\\IngressoResponseDto.cs",
+              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\Responses\\IngressoResponseDto.cs",
+              "RelativeToolTip": "Dtos\\Responses\\IngressoResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T15:25:30.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EventoResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\Responses\\EventoResponseDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\Responses\\EventoResponseDto.cs",
+              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\Responses\\EventoResponseDto.cs",
+              "RelativeToolTip": "Dtos\\Responses\\EventoResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T15:25:14.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LocalResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\Responses\\LocalResponseDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\Responses\\LocalResponseDto.cs",
+              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\Responses\\LocalResponseDto.cs",
+              "RelativeToolTip": "Dtos\\Responses\\LocalResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T15:24:59.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClienteResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\Responses\\ClienteResponseDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\Responses\\ClienteResponseDto.cs",
+              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\Responses\\ClienteResponseDto.cs",
+              "RelativeToolTip": "Dtos\\Responses\\ClienteResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T15:24:37.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ArtistaResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\Responses\\ArtistaResponseDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\Responses\\ArtistaResponseDto.cs",
+              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\Responses\\ArtistaResponseDto.cs",
+              "RelativeToolTip": "Dtos\\Responses\\ArtistaResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T15:24:20.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IngressoDto.cs",
+              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\IngressoDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\IngressoDto.cs",
+              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\IngressoDto.cs",
+              "RelativeToolTip": "Dtos\\IngressoDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T15:23:59.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EventoDto.cs",
+              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\EventoDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\EventoDto.cs",
+              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\EventoDto.cs",
+              "RelativeToolTip": "Dtos\\EventoDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAswBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T15:23:41.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LocalDto.cs",
+              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\LocalDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\LocalDto.cs",
+              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\LocalDto.cs",
+              "RelativeToolTip": "Dtos\\LocalDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T15:23:23.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClienteDto.cs",
+              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\ClienteDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\ClienteDto.cs",
+              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\ClienteDto.cs",
+              "RelativeToolTip": "Dtos\\ClienteDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T15:23:02.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ArtistaDto.cs",
+              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\ArtistaDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\ArtistaDto.cs",
+              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Dtos\\ArtistaDto.cs",
+              "RelativeToolTip": "Dtos\\ArtistaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T15:20:03.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
@@ -92,7 +254,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 11,
+              "Title": "Local.cs",
+              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Entities\\Local.cs",
+              "RelativeDocumentMoniker": "Entities\\Local.cs",
+              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Entities\\Local.cs",
+              "RelativeToolTip": "Entities\\Local.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T00:02:58.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "evento_api.http",
               "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\evento_api.http",
               "RelativeDocumentMoniker": "evento_api.http",
@@ -104,43 +279,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 12,
               "Title": "Ingresso.cs",
               "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Entities\\Ingresso.cs",
               "RelativeDocumentMoniker": "Entities\\Ingresso.cs",
               "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Entities\\Ingresso.cs",
               "RelativeToolTip": "Entities\\Ingresso.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAkwBUAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwCAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-28T00:02:55.383Z"
+              "WhenOpened": "2026-10-28T00:02:55.383Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Local.cs",
-              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Entities\\Local.cs",
-              "RelativeDocumentMoniker": "Entities\\Local.cs",
-              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Entities\\Local.cs",
-              "RelativeToolTip": "Entities\\Local.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAA7wBUAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-23T00:02:58.105Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 13,
               "Title": "Evento.cs",
               "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Entities\\Evento.cs",
               "RelativeDocumentMoniker": "Entities\\Evento.cs",
               "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Entities\\Evento.cs",
               "RelativeToolTip": "Entities\\Evento.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwCQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-29T23:34:42.618Z"
+              "WhenOpened": "2026-09-29T23:34:42.618Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 18,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -148,24 +313,49 @@
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-08-19T00:02:38.421Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-19T00:02:38.421Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 15,
               "Title": "Artista.cs",
               "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Entities\\Artista.cs",
               "RelativeDocumentMoniker": "Entities\\Artista.cs",
               "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Entities\\Artista.cs",
               "RelativeToolTip": "Entities\\Artista.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBcAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-27T23:58:17.989Z"
+              "WhenOpened": "2026-10-27T23:58:17.989Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 14,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Entities\\Cliente.cs",
+              "RelativeDocumentMoniker": "Entities\\Cliente.cs",
+              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Entities\\Cliente.cs",
+              "RelativeToolTip": "Entities\\Cliente.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA+wBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T23:34:54.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T00:08:42.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "C:\\Users\\hyago\\OneDrive\\Documentos\\IFRO - ADS\\PABD - 5\u00BAP\\evento_api\\appsettings.Development.json",
               "RelativeDocumentMoniker": "appsettings.Development.json",
