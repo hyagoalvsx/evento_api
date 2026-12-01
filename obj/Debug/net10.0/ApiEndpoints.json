@@ -1,8 +1,8 @@
 [
   {
-    "ContainingType": "ApiGestaoProcessos.Controllers.HomeController",
+    "ContainingType": "eventos_api.Controllers.ArtistaController",
     "Method": "Get",
-    "RelativePath": "",
+    "RelativePath": "api/Artista",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -10,35 +10,25 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "ApiGestaoProcessos.Controllers.ClientesController",
-    "Method": "Get",
-    "RelativePath": "api/Clientes",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "ApiGestaoProcessos.Controllers.ClientesController",
+    "ContainingType": "eventos_api.Controllers.ArtistaController",
     "Method": "Post",
-    "RelativePath": "api/Clientes",
+    "RelativePath": "api/Artista",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
         "Name": "data",
-        "Type": "ApiGestaoProcessos.Dtos.ClientesDto",
+        "Type": "eventos_api.Dtos.ArtistaDto",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "ApiGestaoProcessos.Controllers.ClientesController",
+    "ContainingType": "eventos_api.Controllers.ArtistaController",
     "Method": "GetById",
-    "RelativePath": "api/Clientes/{id}",
+    "RelativePath": "api/Artista/{id}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -52,51 +42,9 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "ApiGestaoProcessos.Controllers.MarcacoesController",
-    "Method": "Get",
-    "RelativePath": "api/Marcacoes",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "ApiGestaoProcessos.Controllers.MarcacoesController",
-    "Method": "Post",
-    "RelativePath": "api/Marcacoes",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "data",
-        "Type": "ApiGestaoProcessos.Dtos.MarcacaoDto",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "ApiGestaoProcessos.Controllers.MarcacoesController",
-    "Method": "GetById",
-    "RelativePath": "api/Marcacoes/{id}",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "id",
-        "Type": "System.Int32",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "ApiGestaoProcessos.Controllers.MarcacoesController",
+    "ContainingType": "eventos_api.Controllers.ArtistaController",
     "Method": "Put",
-    "RelativePath": "api/Marcacoes/{id}",
+    "RelativePath": "api/Artista/{id}",
     "HttpMethod": "PUT",
     "IsController": true,
     "Order": 0,
@@ -108,16 +56,16 @@
       },
       {
         "Name": "data",
-        "Type": "ApiGestaoProcessos.Dtos.MarcacaoDto",
+        "Type": "eventos_api.Dtos.ArtistaDto",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "ApiGestaoProcessos.Controllers.MarcacoesController",
+    "ContainingType": "eventos_api.Controllers.ArtistaController",
     "Method": "Delete",
-    "RelativePath": "api/Marcacoes/{id}",
+    "RelativePath": "api/Artista/{id}",
     "HttpMethod": "DELETE",
     "IsController": true,
     "Order": 0,
@@ -131,19 +79,9 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "ApiGestaoProcessos.Controllers.HomeController",
-    "Method": "Get2",
-    "RelativePath": "down",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "ApiGestaoProcessos.Controllers.ProcessoController",
+    "ContainingType": "eventos_api.Controllers.ClienteController",
     "Method": "Get",
-    "RelativePath": "processos",
+    "RelativePath": "api/Cliente",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -151,26 +89,332 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "ApiGestaoProcessos.Controllers.ProcessoController",
+    "ContainingType": "eventos_api.Controllers.ClienteController",
     "Method": "Post",
-    "RelativePath": "processos",
+    "RelativePath": "api/Cliente",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "novoProcesso",
-        "Type": "ApiGestaoProcessos.Dtos.ProcessoDto",
+        "Name": "data",
+        "Type": "eventos_api.Dtos.ClienteDto",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "ApiGestaoProcessos.Controllers.ProcessoController",
+    "ContainingType": "eventos_api.Controllers.ClienteController",
     "Method": "GetById",
-    "RelativePath": "processos/{id}",
+    "RelativePath": "api/Cliente/{id}",
     "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.ClienteController",
+    "Method": "Put",
+    "RelativePath": "api/Cliente/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "data",
+        "Type": "eventos_api.Dtos.ClienteDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.ClienteController",
+    "Method": "Delete",
+    "RelativePath": "api/Cliente/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.ClienteController",
+    "Method": "GetIngressos",
+    "RelativePath": "api/Cliente/{id}/ingressos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.EventoController",
+    "Method": "Get",
+    "RelativePath": "api/Evento",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.EventoController",
+    "Method": "Post",
+    "RelativePath": "api/Evento",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "eventos_api.Dtos.EventoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.EventoController",
+    "Method": "GetById",
+    "RelativePath": "api/Evento/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.EventoController",
+    "Method": "Put",
+    "RelativePath": "api/Evento/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "data",
+        "Type": "eventos_api.Dtos.EventoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.EventoController",
+    "Method": "Delete",
+    "RelativePath": "api/Evento/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.EventoController",
+    "Method": "GetIngressos",
+    "RelativePath": "api/Evento/{id}/ingressos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.IngressoController",
+    "Method": "Get",
+    "RelativePath": "api/Ingresso",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.IngressoController",
+    "Method": "Post",
+    "RelativePath": "api/Ingresso",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "eventos_api.Dtos.IngressoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.IngressoController",
+    "Method": "GetById",
+    "RelativePath": "api/Ingresso/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.IngressoController",
+    "Method": "Put",
+    "RelativePath": "api/Ingresso/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "data",
+        "Type": "eventos_api.Dtos.IngressoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.IngressoController",
+    "Method": "Delete",
+    "RelativePath": "api/Ingresso/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.LocalController",
+    "Method": "Get",
+    "RelativePath": "api/Local",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.LocalController",
+    "Method": "Post",
+    "RelativePath": "api/Local",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "eventos_api.Dtos.LocalDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.LocalController",
+    "Method": "GetById",
+    "RelativePath": "api/Local/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.LocalController",
+    "Method": "Put",
+    "RelativePath": "api/Local/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "data",
+        "Type": "eventos_api.Dtos.LocalDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eventos_api.Controllers.LocalController",
+    "Method": "Delete",
+    "RelativePath": "api/Local/{id}",
+    "HttpMethod": "DELETE",
     "IsController": true,
     "Order": 0,
     "Parameters": [

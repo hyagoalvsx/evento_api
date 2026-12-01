@@ -25,12 +25,20 @@ namespace eventos_api.Data
                 .WithMany(a => a.Eventos)
                 .UsingEntity<Dictionary<string, object>>(
                     "Evento_Artista",
-                    j => j.HasOne<Artista>().WithMany().HasForeignKey("id_artista").OnDelete(DeleteBehavior.Cascade),
-                    j => j.HasOne<Evento>().WithMany().HasForeignKey("id_evento").OnDelete(DeleteBehavior.Cascade),
                     j =>
                     {
                         j.ToTable("Evento_Artista");
+                        j.Property<int>("id_evento");
+                        j.Property<int>("id_artista");
                         j.HasKey("id_evento", "id_artista");
+                        j.HasOne<Evento>()
+                            .WithMany()
+                            .HasForeignKey("id_evento")
+                            .OnDelete(DeleteBehavior.Cascade);
+                        j.HasOne<Artista>()
+                            .WithMany()
+                            .HasForeignKey("id_artista")
+                            .OnDelete(DeleteBehavior.Cascade);
                     }
                 );
 
@@ -40,12 +48,20 @@ namespace eventos_api.Data
                 .WithMany(c => c.EventosParticipantes)
                 .UsingEntity<Dictionary<string, object>>(
                     "Participacao_Cliente_Evento",
-                    j => j.HasOne<Cliente>().WithMany().HasForeignKey("id_cliente").OnDelete(DeleteBehavior.Cascade),
-                    j => j.HasOne<Evento>().WithMany().HasForeignKey("id_evento").OnDelete(DeleteBehavior.Cascade),
                     j =>
                     {
                         j.ToTable("Participacao_Cliente_Evento");
+                        j.Property<int>("id_evento");
+                        j.Property<int>("id_cliente");
                         j.HasKey("id_evento", "id_cliente");
+                        j.HasOne<Evento>()
+                            .WithMany()
+                            .HasForeignKey("id_evento")
+                            .OnDelete(DeleteBehavior.Cascade);
+                        j.HasOne<Cliente>()
+                            .WithMany()
+                            .HasForeignKey("id_cliente")
+                            .OnDelete(DeleteBehavior.Cascade);
                     }
                 );
         }

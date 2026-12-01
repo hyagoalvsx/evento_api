@@ -1,16 +1,30 @@
 using eventos_api.Data;
+using eventos_api.Profiles;
+using eventos_api.Services;
 using Microsoft.EntityFrameworkCore;
 using System.Text.Json.Serialization;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Configuração do Entity Framework Core com MySql
+// Configuração do Entity Framework Core com MySQL (MySql.EntityFrameworkCore)
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
-var serverVersion = new MySqlServerVersion(new Version(8, 0, 36));
 
 builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseMySql(connectionString, serverVersion)
+    options.UseMySQL(connectionString!)
 );
+
+// Configuração do AutoMapper
+builder.Services.AddAutoMapper(cfg =>
+{
+    cfg.AddProfile<AppProfile>();
+});
+
+// Registro dos Services
+builder.Services.AddScoped<ArtistaService>();
+builder.Services.AddScoped<ClienteService>();
+builder.Services.AddScoped<EventoService>();
+builder.Services.AddScoped<IngressoService>();
+builder.Services.AddScoped<LocalService>();
 
 // Adiciona os controllers e tratamento de ciclos no JSON
 builder.Services.AddControllers().AddJsonOptions(options =>
@@ -20,10 +34,8 @@ builder.Services.AddControllers().AddJsonOptions(options =>
 });
 
 // Configuração do Swagger
-// Configuração do Swagger
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
-
 
 var app = builder.Build();
 
